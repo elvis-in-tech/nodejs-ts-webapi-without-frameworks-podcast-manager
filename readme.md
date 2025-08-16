@@ -1,7 +1,5 @@
 # Podcast Manager - README
 
-![Podcast Manager Demo](https://via.placeholder.com/800x400?text=Podcast+Manager+Screenshot)
-
 ## Descrição do Projeto
 O Podcast Manager é uma aplicação no estilo Netflix que centraliza episódios de podcasts em vídeo, organizando-os por categorias. A plataforma permite que os usuários descubram e assistam a podcasts de diferentes áreas como saúde, esporte, mentalidade, humor e muito mais.
 
